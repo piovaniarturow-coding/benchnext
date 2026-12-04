@@ -1,0 +1,9 @@
+{
+  "name": "benchnext",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Batch-first diagnostic planning for electronics refurbishment",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": { "start": "node src/server.mjs", "test": "node --test", "docs": "node tools/benchnext-docs.mjs" }
+}

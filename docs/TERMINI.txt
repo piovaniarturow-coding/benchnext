@@ -1,0 +1,35 @@
+Condizioni di licenza BenchNext — versione 1.0
+
+Per «licenziante» si intende il titolare dei diritti che offre questa copia.
+Per «uso commerciale» si intende l’uso per un’impresa, per le attività
+operative o retribuite di un’organizzazione, o per un’attività professionale
+o commerciale, anche individuale. Per «uso personale» si intende l’uso da
+parte di una persona fisica al di fuori di tali attività.
+
+Licenza personale. Il licenziante concede una licenza perpetua, gratuita
+e non esclusiva per installare ed eseguire BenchNext per uso personale,
+alle presenti condizioni.
+
+Valutazione commerciale. Il licenziante concede una sola valutazione
+gratuita e non esclusiva di 30 giorni consecutivi per utente commerciale
+o organizzazione, dal primo avvio della valutazione. Il periodo si applica
+all’utente commerciale e non alla singola copia, installazione, area di
+lavoro o account. Dopo la scadenza l’uso commerciale richiede una licenza
+rilasciata dal licenziante. Restano possibili consultazione ed esportazione
+dei dati esistenti, gestione dell’accesso e attivazione. Una licenza
+commerciale è soggetta alla durata e all’ambito concordati.
+
+Distribuzione e sorgente. La licenza autorizza installazione, esecuzione e
+backup interni. Non autorizza redistribuzione, sublicenza o offerta di
+servizi a terzi basati sul software. Restano salvi i diritti inderogabili.
+
+Dati. L’utente conserva i propri diritti sui dati dei lotti. Se attiva un
+fornitore AI, le richieste inoltrate sono soggette alle relative condizioni
+e politiche. Le stime aiutano l’operatore e dipendono dai dati inseriti.
+
+Garanzie e responsabilità. Nei limiti di legge il software è fornito
+«così com’è», senza garanzie, e il licenziante esclude responsabilità per
+danni indiretti o consequenziali. Restano salvi diritti, garanzie, rimedi
+e responsabilità inderogabili.
+
+La licenza commerciale si attiva offline ed è vincolata all’area di lavoro.

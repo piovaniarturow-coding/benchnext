@@ -1,0 +1,37 @@
+BenchNext Software License Terms — version 1.0
+
+“Licensor” means the copyright holder offering this copy of BenchNext.
+“Commercial use” means use for a business, an organization’s paid or
+operational activities, or a trade or profession, even by an individual.
+“Personal use” means use by an individual exclusively outside those activities.
+
+Personal license. The licensor grants you a perpetual, royalty-free,
+non-exclusive license to install and run BenchNext for personal use,
+subject to these terms.
+
+Commercial evaluation. The licensor grants an organization or other
+commercial user one royalty-free, non-exclusive evaluation period of 30
+consecutive days starting when that user first sets up BenchNext for
+commercial evaluation. That period applies to the commercial user, not to
+each install, copy, user, or workspace. Commercial use after expiry requires
+a commercial license from the licensor. Expiry permits access only to view and
+export existing work order data and to manage access or activate a license.
+A paid grant is subject to its agreed scope and term.
+
+Distribution and source. These terms grant installation, execution and
+internal backup rights only. They grant no right to redistribute,
+sublicense, or commercially offer or host the software for third parties.
+Rights that cannot be restricted under applicable law are preserved.
+
+Your data. You retain your rights in your work order data. If you enable an
+AI provider, requests you send through that provider are subject to the
+provider’s terms and data handling. BenchNext’s estimates are based on
+operator inputs and are intended to support operator judgment.
+
+Warranty and liability. To the extent permitted by law, the software is
+provided as is, without warranties, and the licensor excludes liability
+for indirect or consequential loss. Nothing in these terms excludes
+non-waivable rights, warranties, remedies, or liability.
+
+This distribution uses offline, workspace-bound commercial activation.
+Commercial continuation is authorized only under a valid commercial grant.

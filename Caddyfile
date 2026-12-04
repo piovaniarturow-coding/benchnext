@@ -1,0 +1,4 @@
+{$BENCH_DOMAIN} {
+  encode zstd gzip
+  reverse_proxy app:3210
+}

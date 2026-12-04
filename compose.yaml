@@ -1,0 +1,27 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      BENCH_ORIGIN: "https://${BENCH_DOMAIN:?Set BENCH_DOMAIN in .env}"
+      BENCH_SETUP_TOKEN: "${BENCH_SETUP_TOKEN:?Set a setup token in .env}"
+      BENCH_LICENSE_PUBLIC_KEY_FILE: "${BENCH_LICENSE_PUBLIC_KEY_FILE:-}"
+      BENCH_OLLAMA_ORIGIN: "${BENCH_OLLAMA_ORIGIN:-}"
+    volumes:
+      - bench-data:/app/data
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      BENCH_DOMAIN: "${BENCH_DOMAIN:?Set BENCH_DOMAIN in .env}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+volumes:
+  bench-data:
+  caddy-data:
+  caddy-config:

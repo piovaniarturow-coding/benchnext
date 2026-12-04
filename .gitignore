@@ -1,0 +1,7 @@
+/data/
+/node_modules/
+/.env
+*.sqlite*
+*.pem
+vault.key
+.DS_Store

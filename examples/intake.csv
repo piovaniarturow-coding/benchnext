@@ -1,0 +1,4 @@
+id,name,state,resale,salvage,minutes,probability,test_minutes,needs,note
+LAP-01,Example laptop,good,210,25,20,0.8,10,LCD-A,Replacement screen needed
+LAP-02,Example laptop,unknown,185,24,25,0.7,8,LCD-A|BAT-A,"Needs display and battery, board untested"
+LAP-03,Example laptop,failed,190,22,0,0.8,6,,Candidate donor

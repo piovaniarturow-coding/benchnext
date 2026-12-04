@@ -1,0 +1,164 @@
+{
+  "name": "ThinkPad T480 · Intake 024",
+  "devices": [
+    {
+      "id": "T480-01",
+      "name": "ThinkPad T480",
+      "state": "good",
+      "p": 0.8,
+      "test": 8,
+      "resale": 220,
+      "salvage": 36,
+      "minutes": 20,
+      "needs": [
+        "T480-LCD"
+      ],
+      "note": ""
+    },
+    {
+      "id": "T480-02",
+      "name": "ThinkPad T480",
+      "state": "good",
+      "p": 0.8,
+      "test": 8,
+      "resale": 208,
+      "salvage": 32,
+      "minutes": 26,
+      "needs": [
+        "T480-LCD",
+        "T480-BAT"
+      ],
+      "note": ""
+    },
+    {
+      "id": "T480-03",
+      "name": "ThinkPad T480",
+      "state": "failed",
+      "p": 0.8,
+      "test": 8,
+      "resale": 205,
+      "salvage": 24,
+      "minutes": 0,
+      "needs": [],
+      "note": ""
+    },
+    {
+      "id": "T480-04",
+      "name": "ThinkPad T480",
+      "state": "unknown",
+      "p": 0.78,
+      "test": 12,
+      "resale": 198,
+      "salvage": 29,
+      "minutes": 18,
+      "needs": [
+        "T480-BAT"
+      ],
+      "note": ""
+    },
+    {
+      "id": "T480-05",
+      "name": "ThinkPad T480",
+      "state": "good",
+      "p": 0.8,
+      "test": 8,
+      "resale": 174,
+      "salvage": 28,
+      "minutes": 15,
+      "needs": [
+        "DDR4-8GB"
+      ],
+      "note": ""
+    },
+    {
+      "id": "T480-06",
+      "name": "ThinkPad T480",
+      "state": "good",
+      "p": 0.8,
+      "test": 8,
+      "resale": 161,
+      "salvage": 25,
+      "minutes": 12,
+      "needs": [],
+      "note": ""
+    },
+    {
+      "id": "T480-07",
+      "name": "ThinkPad T480",
+      "state": "failed",
+      "p": 0.8,
+      "test": 8,
+      "resale": 198,
+      "salvage": 22,
+      "minutes": 0,
+      "needs": [],
+      "note": ""
+    },
+    {
+      "id": "T480-08",
+      "name": "ThinkPad T480",
+      "state": "unknown",
+      "p": 0.45,
+      "test": 15,
+      "resale": 164,
+      "salvage": 32,
+      "minutes": 35,
+      "needs": [
+        "T480-LCD"
+      ],
+      "note": ""
+    }
+  ],
+  "parts": [
+    {
+      "id": "LCD-03",
+      "source": "T480-03",
+      "group": "T480-LCD",
+      "cost": 6,
+      "state": "unknown",
+      "p": 0.88,
+      "test": 4
+    },
+    {
+      "id": "BAT-07",
+      "source": "T480-07",
+      "group": "T480-BAT",
+      "cost": 4,
+      "state": "unknown",
+      "p": 0.68,
+      "test": 6
+    },
+    {
+      "id": "RAM-07",
+      "source": "T480-07",
+      "group": "DDR4-8GB",
+      "cost": 3,
+      "state": "good",
+      "p": 0.95,
+      "test": 5
+    },
+    {
+      "id": "BAT-STOCK",
+      "source": null,
+      "group": "T480-BAT",
+      "cost": 18,
+      "state": "good",
+      "p": 0.95,
+      "test": 6
+    }
+  ],
+  "catalog": [
+    {
+      "group": "T480-LCD",
+      "cost": 104
+    },
+    {
+      "group": "T480-BAT",
+      "cost": 52
+    },
+    {
+      "group": "DDR4-8GB",
+      "cost": 23
+    }
+  ]
+}
